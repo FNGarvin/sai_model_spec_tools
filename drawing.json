@@ -1,0 +1,11 @@
+{
+  "target_model_path": "../ComfyUI/models/loras/5yocrayon1.flux.safetensors",
+  "modelspec.title": "Can you draw like a five-year-old? Children's Crayon Drawing Style",
+  "modelspec.author": "NobodyButMeow",
+  "modelspec.description": "No, unfortunately, I cannot draw like a five-year-old anymore, so I need this LoRA to help me out 😅. Trained on nineteen random children's crayon drawings I found on the web. I cannot actually verify if the children are under the age of five or not 😎.\n\n“It took me four years to paint like Raphael, but a lifetime to paint like a child.” - Pablo Picasso (Picasso should appreciate this LoRA then 😹).\n\nThere are two ways to use this LoRA. If you just prompt for \"drawing\", then the LoRA will produce images that look like an artist trying to draw like a 5yo but failing.\n\nBut if you pepper your prompt with phrases like \"This is a colorful, whimsical drawing, depicting a simple, childlike illustration of...\" then you will get an image that actually looks like something drawn by a 5yo. Please look at the image gallery for prompt idea for creating these imitation drawing.\n\nhttps://civitai.com/models/1175139/can-you-draw-like-a-five-year-old-childrens-crayon-drawing-style?modelVersionId=1322264",
+  "thumbnail_filename": "drawing.png",
+  "modelspec.architecture": "flux-1.dev",
+  "trigger_words": [ "A colorful, whimsical drawing, depicting a simple, childlike illustration of" ],
+  "modelspec.date": "2025-01-23",
+  "modelspec.resolution": "1024x1536"
+}
